@@ -13,10 +13,11 @@ I am a **Data Scientist & Data Analyst** with an **M.Sc. in Data Science** from 
 ---
 
 ### 🔗 Connect with Me
-### 🔗 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Open_to_Work-28A745?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-00C7B7?style=for-the-badge&logo=githubpages&logoColor=white)](https://harishrsharma.github.io/HarishSharma.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Open_to_Work-28A745?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harishrsharma/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/harishrsharma1405/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
+
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harishrsharma1405@gmail.com)
 
 
 
