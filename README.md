@@ -8,7 +8,6 @@ I am a **Data Scientist & Data Analyst** with an **M.Sc. in Data Science** from 
   - **AI Research Working Student @ Seeburger** — Developed Retrieval-Augmented Generation (RAG) pipelines using `LangChain`, `Neo4j`, and LLMs.
 - 🎓 **Education:** M.Sc. in Data Science (University of Koblenz) | B.E. in Computer Science (Mumbai University).
 - 🛠️ **Core Stack:** Python, SQL, PostgreSQL, Power BI, Tableau, FastAPI, Docker, Apache Airflow, PyTorch, Neo4j, AWS Lambda.
-- 🌱 **Open to:** Full-time roles in **Data Analytics, Data Science, Data Engineering, or Applied AI** across Europe, the Middle East, and India.
 
 ---
 
